@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aksi Hijau</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4fff7;
+      color: #222;
+    }
+
+    header {
+      background: #0f5132;
+      color: white;
+      padding: 20px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header h1 {
+      font-size: 26px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #b7ffcc;
+    }
+
+    .hero {
+      min-height: 90vh;
+      background: linear-gradient(rgba(0,80,40,0.7), rgba(0,80,40,0.7)),
+      url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee") center/cover;
+      color: white;
+      display: flex;
+      align-items: center;
+      padding: 50px;
+    }
+
+    .hero-content {
+      max-width: 650px;
+    }
+
+    .hero h2 {
+      font-size: 48px;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 20px;
+      margin-bottom: 30px;
+      line-height: 1.6;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 25px;
+      background: #28a745;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background: #1e7e34;
+    }
+
+    section {
+      padding: 70px 50px;
+    }
+
+    .title {
+      text-align: center;
+      font-size: 32px;
+      color: #0f5132;
+      margin-bottom: 40px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      color: #198754;
+      margin-bottom: 15px;
+    }
+
+    .progress-box {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      max-width: 700px;
+      margin: auto;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .progress {
+      background: #ddd;
+      border-radius: 20px;
+      overflow: hidden;
+      margin: 20px 0;
+    }
+
+    .progress-bar {
+      width: 65%;
+      background: #28a745;
+      color: white;
+      padding: 10px;
+      text-align: center;
+    }
+
+    form {
+      background: white;
+      max-width: 500px;
+      margin: auto;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    input, textarea, select {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+    }
+
+    footer {
+      background: #0f5132;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      margin-top: 50px;
+    }
+
+    .dashboard {
+      background: #e9fff0;
+      border-left: 5px solid #198754;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    @media(max-width: 768px) {
+      header {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      nav {
+        margin-top: 15px;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 8px;
+      }
+
+      .hero h2 {
+        font-size: 34px;
+      }
+
+      section {
+        padding: 50px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🌱 Aksi Hijau</h1>
+    <nav>
+      <a href="#home">Beranda</a>
+      <a href="#tentang">Tentang</a>
+      <a href="#program">Program</a>
+      <a href="#donasi">Donasi</a>
+      <a href="#edukasi">Edukasi</a>
+      <a href="#registrasi">Registrasi</a>
+      <a href="#login">Login</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h2>Bersama Menanam Harapan untuk Bumi</h2>
+      <p>
+        Aksi Hijau adalah website crowdfunding untuk mendukung penanaman mangrove
+        dan edukasi pengelolaan sampah warga di Tangerang Selatan.
+      </p>
+      <a href="#donasi" class="btn">Donasi Sekarang</a>
+    </div>
+  </section>
+
+  <section id="tentang">
+    <h2 class="title">Tentang Kami</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Visi</h3>
+        <p>Mewujudkan masyarakat yang peduli lingkungan dan aktif menjaga kelestarian alam.</p>
+      </div>
+      <div class="card">
+        <h3>Misi</h3>
+        <p>Menggalang dana, mengedukasi warga, dan mengadakan kegiatan lingkungan secara berkelanjutan.</p>
+      </div>
+      <div class="card">
+        <h3>Lokasi</h3>
+        <p>Komunitas ini berpusat di Tangerang Selatan dan bergerak untuk lingkungan pesisir serta warga sekitar.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="program">
+    <h2 class="title">Program Aksi Hijau</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Penanaman Mangrove</h3>
+        <p>Program penanaman mangrove di pesisir pantai untuk mencegah abrasi dan menjaga ekosistem laut.</p>
+      </div>
+      <div class="card">
+        <h3>Edukasi Sampah</h3>
+        <p>Memberikan pelatihan kepada warga tentang pemilahan sampah organik dan anorganik.</p>
+      </div>
+      <div class="card">
+        <h3>Bersih Lingkungan</h3>
+        <p>Kegiatan gotong royong membersihkan lingkungan sekitar bersama relawan dan member.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="donasi">
+    <h2 class="title">Crowdfunding Donasi</h2>
+    <div class="progress-box">
+      <h3>Target Dana: Rp 50.000.000</h3>
+      <p>Dana Terkumpul: Rp 32.500.000</p>
+
+      <div class="progress">
+        <div class="progress-bar">65%</div>
+      </div>
+
+      <form>
+        <input type="text" placeholder="Nama Donatur" required>
+        <input type="email" placeholder="Email" required>
+        <input type="number" placeholder="Jumlah Donasi" required>
+        <select required>
+          <option value="">Pilih Metode Pembayaran</option>
+          <option>Transfer Bank</option>
+          <option>QRIS</option>
+          <option>E-Wallet</option>
+        </select>
+        <button class="btn" type="submit">Kirim Donasi</button>
+      </form>
+    </div>
+  </section>
+
+  <section id="edukasi">
+    <h2 class="title">Edukasi Lingkungan</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Cara Memilah Sampah</h3>
+        <p>Pisahkan sampah organik, anorganik, dan B3 agar lebih mudah dikelola dan didaur ulang.</p>
+      </div>
+      <div class="card">
+        <h3>Manfaat Mangrove</h3>
+        <p>Mangrove membantu mencegah abrasi, menjadi habitat biota laut, dan menyerap karbon.</p>
+      </div>
+      <div class="card">
+        <h3>Kurangi Plastik</h3>
+        <p>Gunakan tas belanja kain dan botol minum sendiri untuk mengurangi sampah plastik.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="registrasi">
+    <h2 class="title">Registrasi Member</h2>
+    <form>
+      <input type="text" placeholder="Nama Lengkap" required>
+      <input type="email" placeholder="Email" required>
+      <input type="text" placeholder="Nomor HP" required>
+      <input type="text" placeholder="Alamat" required>
+      <input type="password" placeholder="Password" required>
+      <button class="btn" type="submit">Daftar Member</button>
+    </form>
+  </section>
+
+  <section id="login">
+    <h2 class="title">Login Member</h2>
+    <form>
+      <input type="email" placeholder="Email" required>
+      <input type="password" placeholder="Password" required>
+      <button class="btn" type="submit">Login</button>
+    </form>
+  </section>
+
+  <section id="dashboard">
+    <h2 class="title">Dashboard Member</h2>
+    <div class="dashboard">
+      <h3>Selamat Datang, Member Aksi Hijau!</h3>
+      <p>Di dashboard ini member dapat melihat riwayat donasi, mengikuti kegiatan lingkungan, dan mendapatkan informasi terbaru.</p>
+      <br>
+      <p><strong>Riwayat Donasi:</strong> Rp 250.000</p>
+      <p><strong>Status Member:</strong> Aktif</p>
+      <p><strong>Kegiatan Terdaftar:</strong> Penanaman Mangrove</p>
+    </div>
+  </section>
+
+  <section id="kontak">
+    <h2 class="title">Kontak Kami</h2>
+    <form>
+      <input type="text" placeholder="Nama Anda">
+      <input type="email" placeholder="Email Anda">
+      <textarea rows="5" placeholder="Pesan Anda"></textarea>
+      <button class="btn" type="submit">Kirim Pesan</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Aksi Hijau | Komunitas Pemuda Peduli Lingkungan Tangerang Selatan</p>
+  </footer>
+
+</body>
+</html>
